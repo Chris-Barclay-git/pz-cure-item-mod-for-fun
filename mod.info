@@ -1,0 +1,5 @@
+name=Cure Item
+poster=poster.png
+description=Adds an item that cures the zombie virus.
+id=CureItem
+modversion=1

@@ -1,0 +1,12 @@
+module CureItem
+{
+    item CureSerum
+    {
+        DisplayName = Antizin Serum,
+        Icon = Pills,
+        Weight = 0.2,
+        Type = Normal,
+        DisplayCategory = Medical,
+        StaticModel = None,
+    }
+}
