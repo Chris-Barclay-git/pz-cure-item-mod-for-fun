@@ -18,6 +18,18 @@ local function onFillInventoryObjectContextMenu(player, context, items)
 
     context:addOption("Use Serum (Cure Infection)", playerObj, function()
         bodyDamage:setInfected(false)
+
+        -- also clear any bite/scratch wounds so they don't keep the player "infected"
+        for i = 0, bodyDamage:getBodyParts():size() - 1 do
+            local part = bodyDamage:getBodyParts():get(i)
+            if part:bitten() then
+                part:SetBitten(false, false)
+            end
+            if part:scratched() then
+                part:setScratched(false, true)
+            end
+        end
+
         playerObj:getInventory():Remove(serum)
         playerObj:Say("The infection... it's gone.")
     end)

@@ -5,8 +5,7 @@ module CureItem
         DisplayName = Antizin Serum,
         Icon = Pills,
         Weight = 0.2,
-        Type = Normal,
+        ItemType = base:normal,
         DisplayCategory = Medical,
-        StaticModel = None,
     }
 }
